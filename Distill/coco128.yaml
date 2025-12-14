@@ -1,0 +1,5 @@
+train: ft-dataset/images/train
+val: ft-dataset/images/val
+
+nc: 6
+names: ['truck', 'person', 'motorcycle', 'bicycle', 'car', 'bus']

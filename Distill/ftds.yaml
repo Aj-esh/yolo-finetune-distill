@@ -1,0 +1,10 @@
+names:
+  0: truck
+  1: person
+  2: motorcycle
+  3: bicycle
+  4: car
+  5: bus
+path: d:\vscode\DL\cnn\Distill\ft-dataset
+train: images\train
+val: images\val

@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Caches / logs
+*.log
+*.tmp
+.cache/
+
+# ML / large artifacts
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.engine
+*.ckpt
+*.safetensors
+*.npz
+*.h5
+*.weights
+
+# Common output folders
+runs/
+**/runs/
+outputs/
+results/
+checkpoints/
+**/checkpoints/
+
+# Datasets (usually too large for git)
+ft-dataset/
+**/ft-dataset/
+datasets/
+**/datasets/
+data/
+**/data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Project-specific
+Distill/ckpt/
+finetune/runs/
